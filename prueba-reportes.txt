@@ -1,0 +1,26 @@
+Al enviar una petición POST a http://localhost:3000/reportes con el JSON:
+{
+  "tipo": "Infraestructura",
+  "descripcion": "Daño en alumbrado público"
+}
+
+El servidor responde confirmando el registro y devuelve el reporte guardado con un id asignado automáticamente:
+{
+  "mensaje": "Reporte registrado",
+  "reporte": {
+    "id": 1,
+    "tipo": "Infraestructura",
+    "descripcion": "Daño en alumbrado público"
+  }
+}
+
+Luego, al hacer una petición GET a http://localhost:3000/reportes, el servidor devuelve la lista completa de reportes almacenados en memoria (en el array "reportes"):
+[
+  {
+    "id": 1,
+    "tipo": "Infraestructura",
+    "descripcion": "Daño en alumbrado público"
+  }
+]
+
+Esto demuestra que el array reportes funciona como una base de datos temporal: cada POST agrega un nuevo elemento a la lista, y cada GET devuelve el estado actual de esa lista mientras el servidor sigue encendido.

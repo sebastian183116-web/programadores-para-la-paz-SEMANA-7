@@ -1,0 +1,7 @@
+Es importante que las comunidades puedan registrar y consultar reportes o incidencias en una plataforma tecnológica porque esto facilita la comunicación directa entre los ciudadanos y las entidades encargadas de resolver los problemas. Al contar con un canal digital, las personas pueden informar situaciones como daños en infraestructura o problemas ambientales de manera rápida y organizada.
+
+Además, tener un sistema que permita consultar los reportes ya registrados brinda transparencia, ya que cualquier persona puede ver qué incidencias han sido reportadas y dar seguimiento a su estado. Esto evita que la información se pierda o quede únicamente en conversaciones informales.
+
+El uso de arrays y estructuras de datos en memoria, aunque temporal, permite entender cómo funcionan los sistemas más grandes que utilizan bases de datos para guardar esta información de forma permanente. Es un primer paso para construir soluciones más robustas.
+
+En conclusión, este tipo de plataformas fortalece la participación ciudadana, mejora la organización comunitaria y ayuda a que las autoridades prioricen sus respuestas según las necesidades reales reportadas por la comunidad.
